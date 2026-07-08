@@ -271,7 +271,7 @@ php artisan test --filter=PaymentTest
 php artisan test --filter=BookingTest
 ```
 
-The project includes feature coverage for authentication, booking, payment, saved-card, chat, profile, admin, and support-content flows.
+The project includes feature coverage for authentication, booking, payment, saved-card, chat, profile, admin, and support-content flows
 
 ---
 
